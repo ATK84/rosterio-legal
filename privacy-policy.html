@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rosterio — Privacy Policy</title>
+<style>:root{color-scheme:light dark}body{max-width:760px;margin:0 auto;padding:32px 20px;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}a{color:#0aa88f}h1{line-height:1.2}hr{border:0;border-top:1px solid #8884}</style>
+</head><body>
+<h1>Rosterio — Privacy Policy</h1>
+<p><strong>Last updated: 2 December 2026</strong></p>
+<p>This is written to be read, not to be survived. If anything here is unclear, that is a fault in the writing and worth telling us about.</p>
+<hr>
+<h2>The short version</h2>
+<p>Rosterio works on your phone. Your rota, your hours and your pay stay there unless you sign in and turn on sync, or join or run a workplace.</p>
+<p>We do not sell your data. There are no ads, no ad network and no analytics in the app. An employer only ever sees what you have chosen to join their workplace to share: the shifts they published to you, and the hours you clock in through that workplace. They cannot see your personal calendar, your other jobs or your pay.</p>
+<hr>
+<h2>What stays on your phone</h2>
+<p>Everything you enter:</p>
+<ul><li>your shifts, shift types and rotation patterns</li><li>your jobs, pay rates and extra-pay rules</li><li>notes, actual worked times, leave and sickness</li><li>your settings — country, currency, clock format, working-time limits</li></ul>
+<p>None of this leaves the device unless you turn on sync, join a workplace, share your calendar, or export it yourself. Uninstalling the app deletes the copy on the phone.</p>
+<h2>What leaves your phone, and why</h2>
+<h3>If you create an account</h3>
+<p>Signing in uses your <strong>email address</strong> (a sign-in link or a password) or <strong>Sign in with Apple</strong>. We store your email address and an account identifier so you can sign in on another device and so sync, workplaces and sharing know who you are.</p>
+<h3>If you turn on sync</h3>
+<p>Your calendar is copied to our servers so a second device can read it. It is stored under your account and no other user can read it.</p>
+<p>You can delete it at any time — <strong>More → Sync &amp; backup → Delete everything in the cloud</strong> — which leaves your phone's copy untouched.</p>
+<p><strong>Where it is stored:</strong> Supabase, a hosted Postgres service. Supabase acts as a processor on our behalf.</p>
+<h3>If you join or run a workplace</h3>
+<p>A workplace is a rota shared by a manager and their staff.</p>
+<ul><li><strong>What the workplace holds:</strong> its name, its roster (names and roles), the shifts the manager publishes, leave and swap requests, team announcements and the replies to them.</li><li><strong>Who sees what:</strong> everyone on a workplace sees its published rota, so you can see who you are working with. They see only names and shift times — never your pay, notes or contact details. Drafts are visible only to managers.</li><li><strong>Pay:</strong> a manager can record a pay rate for a staff member. Only that person and the managers of that workplace can read it.</li><li><strong>Clocking in:</strong> if your workplace uses the time clock, your clock-in and clock-out times are saved to it. If the workplace has set a location, the app uses your phone's location once, at that moment, to check whether you are on site. That check happens on your phone: your position is not sent to us or to the workplace, and is not stored.</li><li><strong>Leaving:</strong> you can leave a workplace at any time. A manager can remove you.</li></ul>
+<h3>If you share your calendar with somebody</h3>
+<p>Only if you choose to. You pick the person and how much they can see — for example just whether you are busy. You can change or stop sharing at any time, and the change applies on their next read.</p>
+<h3>Notifications</h3>
+<p>Shift reminders are scheduled by your phone, locally. Nothing is sent to a server for them.</p>
+<p>Workplace notifications (a new rota, a request answered, an announcement) use push messages. To send them we store a <strong>device token</strong> against your account and send the message through Google's Firebase Cloud Messaging (Apple's service on iPhone). The token is deleted when you sign out or delete your account.</p>
+<h3>If you export or back up</h3>
+<p>The file goes wherever you send it. That is entirely your choice and we never see it.</p>
+<h3>If you buy Pro</h3>
+<p>The purchase is handled by Google Play or the App Store. We never see your card details. We ask the store whether your purchase is valid, which tells us only that.</p>
+<h2>What we collect automatically</h2>
+<p>No analytics, no advertising identifier and nothing about how you use the app. The one thing we collect automatically is a <strong>crash report</strong> when the app fails.</p>
+<p>If anything else is ever added, this section changes with it before the release ships.</p>
+<h3>Crash reports</h3>
+<p>When the app hits an unexpected error or crash, a diagnostic report is sent to <strong>Firebase Crashlytics</strong> (a Google service, acting as a processor on our behalf) so we can find the fault and fix it. The report contains the error and the point in the code it came from, plus the technical context Crashlytics attaches by default — device model, operating-system version, app version, and a random install identifier it generates. It never contains your shifts, pay, notes or any other calendar content, and it is not linked to your name or your account. A report is only created when something actually goes wrong.</p>
+<h3>Your phone's calendar</h3>
+<p>Only if you turn on <em>Show shifts in my phone's calendar</em> (More). Rosterio then keeps its own "Rosterio" calendar on your phone and only ever reads or changes that one. Nothing in any of your calendars leaves your phone. Turning the setting off removes the Rosterio calendar.</p>
+<h3>Camera, fingerprint and face</h3>
+<p>The camera is used only to scan a join or share code, and nothing it sees is saved or sent. Fingerprint or face unlock is handled entirely by your phone; Rosterio is told only whether it succeeded.</p>
+<h3>No ads</h3>
+<p>Rosterio shows no ads and contains no advertising code. Nothing in the app reads your phone's advertising identifier, and nothing about you is shared with an ad network.</p>
+<h2>Public holidays</h2>
+<p>Bundled with the app and read from your device. Choosing a country does not tell us anything, because nothing is sent.</p>
+<h2>Children</h2>
+<p>Rosterio is for people in work and is not directed at children under 13.</p>
+<h2>Your rights</h2>
+<p>Wherever you are, and regardless of what local law requires:</p>
+<ul><li><strong>See your data</strong> — it is on your phone; export it any time, free, in CSV or calendar format. Export is not behind Pro.</li><li><strong>Delete it</strong> — delete the cloud copy from <strong>More → Sync &amp; backup</strong>, delete your whole account from the <strong>Account</strong> screen inside the app (this removes your cloud data and your sign-in), or uninstall to remove the phone copy. A workplace keeps its own records of past shifts and hours: deleting your account unlinks you from the roster, but your name and published shifts can remain in that workplace's history until its manager removes them — ask us and we will do it.</li><li><strong>Take it elsewhere</strong> — the export is plain CSV and standard ICS, deliberately. Nothing is in a format only we can read.</li><li><strong>Ask us</strong> — email the address below and we will tell you what we hold about you, correct it, or delete it.</li></ul>
+<p>If you are in the UK or EU, our legal basis for holding synced data is the contract to provide the service you asked for.</p>
+<h2>Changes to this policy</h2>
+<p>When this changes in a way that matters, the date at the top changes and the change is listed in the app's release notes.</p>
+<h2>Contact</h2>
+<p><strong><a href="mailto:support@atkodestudio.com">support@atkodestudio.com</a></strong></p>
+<p>We will answer a data question within 30 days, and normally within a few days.</p>
+</body></html>
